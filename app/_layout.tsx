@@ -1,5 +1,10 @@
-import { Stack } from "expo-router";
+import { AuthProvider } from "@/providers/auth-context";
+import { Slot } from "expo-router";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <AuthProvider>
+      <Slot />
+    </AuthProvider>
+  );
 }
